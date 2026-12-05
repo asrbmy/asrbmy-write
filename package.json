@@ -27,13 +27,13 @@
     "@fontsource/atkinson-hyperlegible": "^5.3.0",
     "@fontsource/opendyslexic": "^5.3.0",
     "highlight.js": "^11.10.0",
-    "katex": "^0.19.0",
+    "katex": "^0.19.1",
     "marked": "^14.1.2",
-    "mermaid": "^12.2.0"
+    "mermaid": "^12.4.1"
   },
   "optionalDependencies": {
-    "fast-xml-parser": "^5.11.2",
-    "sharp": "^0.35.5",
-    "turndown": "^7.2.4"
+    "fast-xml-parser": "^5.12.1",
+    "sharp": "^0.35.6",
+    "turndown": "^7.2.5"
   }
 }
